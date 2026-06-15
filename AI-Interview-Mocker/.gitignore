@@ -1,0 +1,35 @@
+# Virtual Environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Recordings (large files)
+recordings/videos/
+recordings/audios/
+
+# Reports (personal data)
+reports/*.pdf
+reports/*.json
+
+# Models
+models/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets — NEVER push API keys
+app/config.py
+.streamlit/secrets.toml
+
+# Temp files
+*.wav
+*.avi
